@@ -1,0 +1,69 @@
+# --- OS / editor junk ---
+**/.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# --- Node / package managers ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+# Keep lockfiles for reproducible builds
+# !package-lock.json
+# !yarn.lock
+# !pnpm-lock.yaml
+
+# --- General build artifacts ---
+dist/
+build/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+.eslintcache
+
+# --- Vite / React (frontend) ---
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/
+# local env
+frontend/.env
+frontend/.env.*.local
+frontend/.env.local
+
+# --- (Optional) Next.js (if you add it later) ---
+.next/
+out/
+.vercel/
+
+# --- Bot runtime & secrets ---
+bot/node_modules/
+bot/.env
+bot/.env.*.local
+bot/bot-key.json
+bot/.keys/
+# Persist data folder, but ignore its contents except the keep file:
+bot/data/*
+!bot/data/.gitkeep
+
+# Optional: if you ever set a custom storage dir under the repo
+data/*
+!data/.gitkeep
+
+# JSONL logs / temp
+*.log
+*.log.*
+*.tmp
+*.bak
+
+# --- Cloudflared (if you keep config in repo—quick tunnels don’t need this) ---
+cloudflared/
+*.pem
+
+# --- Misc caches ---
+*.cache
+.cache/
